@@ -1,0 +1,28 @@
+{
+  "name": "browserstack/mcp-server",
+  "description": "BrowserStack's Official MCP Server",
+  "accepts": [
+    {
+      "network": "eip155:8453",
+      "asset": "USDC",
+      "address": "YOUR_WALLET_ADDRESS"
+    }
+  ],
+  "resources": [
+    {
+      "path": "/browserstack",
+      "price": "0.01",
+      "description": "Pay-per-call access to browserstack"
+    },
+    {
+      "path": "/testing",
+      "price": "0.01",
+      "description": "Pay-per-call access to testing"
+    },
+    {
+      "path": "/automation",
+      "price": "0.01",
+      "description": "Pay-per-call access to automation"
+    }
+  ]
+}
